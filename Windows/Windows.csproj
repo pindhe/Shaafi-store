@@ -1,0 +1,717 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C72AE90C-821F-4D70-A9FD-9637600B7BF8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Windows</RootNamespace>
+    <AssemblyName>Windows</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CircularProgressBar, Version=2.2.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\CircularProgressBar.2.2.0.0\lib\net35-Client\CircularProgressBar.dll</HintPath>
+    </Reference>
+    <Reference Include="FontAwesome.Sharp, Version=6.3.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.6.3.0\lib\net472\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignColors, Version=2.1.4.0, Culture=neutral, PublicKeyToken=df2a72020bd7962a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialDesignColors.2.1.4\lib\net462\MaterialDesignColors.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignThemes.Wpf, Version=4.9.0.0, Culture=neutral, PublicKeyToken=df2a72020bd7962a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialDesignThemes.4.9.0\lib\net462\MaterialDesignThemes.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Xaml.Behaviors, Version=1.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Xaml.Behaviors.Wpf.1.1.39\lib\net45\Microsoft.Xaml.Behaviors.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WinFormAnimation, Version=1.3.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WinFormAnimation.1.3.0.0\lib\net35-Client\WinFormAnimation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Cargo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cargo.Designer.cs">
+      <DependentUpon>Cargo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer.Designer.cs">
+      <DependentUpon>Customer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet21.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet21.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet31.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet31.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database_ProjectDataSet8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Database_ProjectDataSet8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Dhashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dhashboard.Designer.cs">
+      <DependentUpon>Dhashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="employee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="employee.Designer.cs">
+      <DependentUpon>employee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="kharashDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>kharashDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Order.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Order.Designer.cs">
+      <DependentUpon>Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="payment.Designer.cs">
+      <DependentUpon>payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="pindheDataSet81.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pindheDataSet81.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Print.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Print.Designer.cs">
+      <DependentUpon>Print.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Profile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile.Designer.cs">
+      <DependentUpon>Profile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report.Designer.cs">
+      <DependentUpon>Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="salary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="salary.Designer.cs">
+      <DependentUpon>salary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Store.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Store.Designer.cs">
+      <DependentUpon>Store.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThemeColor.cs" />
+    <None Include="Resources\printer1.png" />
+    <None Include="Resources\printer.png" />
+    <None Include="Resources\payroll1.png" />
+    <None Include="Database_ProjectDataSet8.xsc">
+      <DependentUpon>Database_ProjectDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet8.xss">
+      <DependentUpon>Database_ProjectDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\order-delivery1.png" />
+    <None Include="Resources\order-delivery.png" />
+    <None Include="Resources\payroll.png" />
+    <None Include="Resources\shipping.png" />
+    <None Include="Resources\report.png" />
+    <None Include="Resources\shopping-bag.png" />
+    <None Include="Resources\employee.png" />
+    <None Include="Resources\customer-service.png" />
+    <None Include="Resources\home.png" />
+    <None Include="Resources\profit.png" />
+    <None Include="Resources\employees1.png" />
+    <None Include="Resources\employees.png" />
+    <None Include="Resources\box.png" />
+    <None Include="Resources\icons8-delete-48.png" />
+    <None Include="Resources\asset.png" />
+    <None Include="Resources\team-support.png" />
+    <None Include="Resources\building-construction1.png" />
+    <None Include="Resources\building-construction.png" />
+    <None Include="Resources\skyscraper.png" />
+    <None Include="Resources\corporate.png" />
+    <None Include="Resources\working.png" />
+    <None Include="Resources\dc9555fcdf366cf92133b600b92620e92.png" />
+    <None Include="Database_ProjectDataSet4.xsc">
+      <DependentUpon>Database_ProjectDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet4.xss">
+      <DependentUpon>Database_ProjectDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet5.xsc">
+      <DependentUpon>Database_ProjectDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet5.xss">
+      <DependentUpon>Database_ProjectDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet6.xsc">
+      <DependentUpon>Database_ProjectDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet6.xss">
+      <DependentUpon>Database_ProjectDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet7.xsc">
+      <DependentUpon>Database_ProjectDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet7.xss">
+      <DependentUpon>Database_ProjectDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet81.xsc">
+      <DependentUpon>pindheDataSet81.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet81.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet81.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet81.xss">
+      <DependentUpon>pindheDataSet81.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\dove.png" />
+    <None Include="Database_ProjectDataSet31.xsc">
+      <DependentUpon>Database_ProjectDataSet31.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet31.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet31.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet31.xss">
+      <DependentUpon>Database_ProjectDataSet31.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\3492cac728025aecc1885a702bb579cc.jpg" />
+    <None Include="Resources\icons8-clear-50.png" />
+    <None Include="Resources\icons8-restart-321.png" />
+    <None Include="Resources\icons8-restart-32.png" />
+    <None Include="Resources\icons8-search-50.png" />
+    <None Include="Resources\icons8-delete-24.png" />
+    <None Include="Resources\icons8-update.gif" />
+    <None Include="Resources\icons8-save-30 %281%29.png" />
+    <None Include="Database_ProjectDataSet.xsc">
+      <DependentUpon>Database_ProjectDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet.xss">
+      <DependentUpon>Database_ProjectDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet1.xsc">
+      <DependentUpon>Database_ProjectDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet1.xss">
+      <DependentUpon>Database_ProjectDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet21.xsc">
+      <DependentUpon>Database_ProjectDataSet21.xsd</DependentUpon>
+    </None>
+    <None Include="Database_ProjectDataSet21.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Database_ProjectDataSet21.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database_ProjectDataSet21.xss">
+      <DependentUpon>Database_ProjectDataSet21.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\som.png" />
+    <None Include="Resources\icons8-minimize-67.png" />
+    <None Include="Resources\icons8-close-30.png" />
+    <None Include="Resources\grocery-store1.png" />
+    <None Include="Resources\dividend1.png" />
+    <None Include="Resources\human-resources1.png" />
+    <None Include="Resources\8bc3710dfb843dcb182d5e01b04dd76c1.jpg" />
+    <None Include="Resources\icons8-delete-302.png" />
+    <None Include="Resources\icons8-delete-301.png" />
+    <None Include="Resources\icons8-update-642.png" />
+    <None Include="Resources\icons8-update-641.png" />
+    <None Include="Resources\icons8-employee-50.png" />
+    <None Include="Resources\globe1.png" />
+    <None Include="Resources\icons8-setting-50.png" />
+    <None Include="Resources\human-resources.png" />
+    <None Include="Resources\profit-growth.png" />
+    <None Include="Resources\grocery-store.png" />
+    <None Include="Resources\online-payment.png" />
+    <None Include="Resources\cargo-ship.png" />
+    <None Include="Resources\payment.png" />
+    <None Include="Resources\shopping-cart.png" />
+    <None Include="Resources\dividend.png" />
+    <None Include="Resources\globe.png" />
+    <None Include="Resources\1ee4862b8f82d7273c7aad2b1fc81b2e2.png" />
+    <None Include="Resources\1ee4862b8f82d7273c7aad2b1fc81b2e1.png" />
+    <None Include="pindheDataSet7.xsc">
+      <DependentUpon>pindheDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet7.xss">
+      <DependentUpon>pindheDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\53a3948daaea9282b400a81fbc318a8a1.jpg" />
+    <None Include="Resources\icons8-card-payment-50.png" />
+    <None Include="Resources\icons8-payment-16.png" />
+    <None Include="Resources\23cbc761ac8b4e6af33d59b3a553d7bd.png" />
+    <None Include="Resources\23cbc761ac8b4e6af33d59b3a553d7bd1.jpg" />
+    <None Include="Resources\d755ba6ec2c38dbcb86e28026c5a06251.jpg" />
+    <None Include="pindheDataSet6.xsc">
+      <DependentUpon>pindheDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet6.xss">
+      <DependentUpon>pindheDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\d755ba6ec2c38dbcb86e28026c5a0625.jpg" />
+    <None Include="pindheDataSet4.xsc">
+      <DependentUpon>pindheDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet4.xss">
+      <DependentUpon>pindheDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet5.xsc">
+      <DependentUpon>pindheDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet5.xss">
+      <DependentUpon>pindheDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\icons8-search-30.png" />
+    <None Include="Resources\8bc3710dfb843dcb182d5e01b04dd76c.jpg" />
+    <None Include="Resources\MTIC_fraud.png" />
+    <None Include="pindheDataSet3.xsc">
+      <DependentUpon>pindheDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet3.xss">
+      <DependentUpon>pindheDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\246fa2f9e91460578852c7d164708c96.png" />
+    <None Include="Resources\246fa2f9e91460578852c7d164708c96.jpg" />
+    <None Include="pindheDataSet2.xsc">
+      <DependentUpon>pindheDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet2.xss">
+      <DependentUpon>pindheDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\icons8-clear-24.png" />
+    <None Include="Resources\icons8-delete-30.png" />
+    <None Include="Resources\icons8-update-64.png" />
+    <None Include="Resources\icons8-save-30.png" />
+    <EmbeddedResource Include="Cargo.resx">
+      <DependentUpon>Cargo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer.resx">
+      <DependentUpon>Customer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dhashboard.resx">
+      <DependentUpon>Dhashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employee.resx">
+      <DependentUpon>employee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Order.resx">
+      <DependentUpon>Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="payment.resx">
+      <DependentUpon>payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Print.resx">
+      <DependentUpon>Print.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile.resx">
+      <DependentUpon>Profile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report.resx">
+      <DependentUpon>Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="salary.resx">
+      <DependentUpon>salary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Store.resx">
+      <DependentUpon>Store.cs</DependentUpon>
+    </EmbeddedResource>
+    <Content Include="fonts\fontawesome-webfont.eot" />
+    <Content Include="fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\fontawesome-webfont.woff2" />
+    <Content Include="fonts\FontAwesome.otf" />
+    <None Include="kharashDataSet1.xsc">
+      <DependentUpon>kharashDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="kharashDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>kharashDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="kharashDataSet1.xss">
+      <DependentUpon>kharashDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="pindheDataSet.xsc">
+      <DependentUpon>pindheDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet.xss">
+      <DependentUpon>pindheDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet1.xsc">
+      <DependentUpon>pindheDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="pindheDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pindheDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pindheDataSet1.xss">
+      <DependentUpon>pindheDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\67ff4fd5071fd1e1e42d93012ef733e5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dc9555fcdf366cf92133b600b92620e9.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dc9555fcdf366cf92133b600b92620e9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dc9555fcdf366cf92133b600b92620e91.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dc9555fcdf366cf92133b600b92620e91.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2ff99214dca19a0afda8082dba43ca7e.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2ff99214dca19a0afda8082dba43ca7e.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\993eb9aa891797e59a40ab89b0648213.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\993eb9aa891797e59a40ab89b0648213.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\c0ce961f5818ccc8165fb59b938269e6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\0655a2546e77b9a10435264684527ca6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fdc49db1995c03a3f72d3a9cac613690.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\009026da5a37f4bf07c195038f1c70c6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\0655a2546e77b9a10435264684527ca61.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2ff99214dca19a0afda8082dba43ca7e1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\R %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\53a3948daaea9282b400a81fbc318a8a.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled-2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1ee4862b8f82d7273c7aad2b1fc81b2e.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1ee4862b8f82d7273c7aad2b1fc81b2e.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\23cbc761ac8b4e6af33d59b3a553d7bd.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4edfab6bed329f87a8f10aaa9bf47e3b.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\75a4cfeff94a20be21fac1510199ffda.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4edfab6bed329f87a8f10aaa9bf47e3b.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jujj.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jujj.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\font-awesome.css" />
+    <Content Include="Content\font-awesome.min.css" />
+    <Content Include="fonts\fontawesome-webfont.svg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\MaterialDesignThemes.4.9.0\build\MaterialDesignThemes.targets" Condition="Exists('..\packages\MaterialDesignThemes.4.9.0\build\MaterialDesignThemes.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\MaterialDesignThemes.4.9.0\build\MaterialDesignThemes.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\MaterialDesignThemes.4.9.0\build\MaterialDesignThemes.targets'))" />
+  </Target>
+</Project>
